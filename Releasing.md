@@ -15,9 +15,14 @@ Quick guide for cutting a release.
 
    There must be no build errors or test failures.
 
-1. Deploy with maven, again with the `release` profile. Tests can be skipped this time to save time. For this step you need permission to the OSSRH staging repository. Talk to the jeo devs about gaining access. It also requires that you set up a gpg key for signing artifacts. See the [OSSRH Guide](http://central.sonatype.org/pages/ossrh-guide.html) for details.
+1. Deploy with maven, again with the `release` profile. Tests can be skipped this time to save time. For this step you need permission to the OSSRH staging repository. Talk to the jeo devs about gaining access but the short of it is:
 
+   1. Create an account in [Sonatype JIRA](https://issues.sonatype.org/secure/Signup!default.jspa)
+   1. Create a [new ticket](https://issues.sonatype.org/browse/OSSRH) asking to be associated with the jeo project as a developer.
+   1. Setup a GPG signing key as described [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html)
+        
    Once ready stage the release artifacts:
 
         mvn deploy -P release -DskipTests -Dgpg.passphrase=<passphrase>
 
+1. Once artifacts have uploaded log into the Sonatype repository manager using the same credentials as JIRA. Release the deployment as described in this [guide](http://central.sonatype.org/pages/releasing-the-deployment.html).
