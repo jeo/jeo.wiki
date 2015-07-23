@@ -37,21 +37,21 @@ Quick guide for cutting a release.
 
 1. Switch back to the root of the main repository and build the api docs with maven:
 
-       mvn javadoc:aggregate
+        mvn javadoc:aggregate
 
 1. Copy the built docs into the repository:
 
-      rm -r ../api/* 
-      cp target/site/apidocs/* ../api/
+        rm -r ../api/* 
+        cp target/site/apidocs/* ../api/
 
 1. Commit changes to the api repository and push:
 
-     cd ../api
-     git add .
-     git commit -m "Updating api docs for version 0.7"
-     git push origin gh-pages
+        cd ../api
+        git add .
+        git commit -m "Updating api docs for version 0.7"
+        git push origin gh-pages
 
 1. Tag and push:
 
-     git tag 0.7
-     git push origin 0.7
+        git tag 0.7
+        git push origin 0.7
