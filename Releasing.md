@@ -29,5 +29,5 @@ Quick guide for cutting a release.
 
         mvn deploy -P release -DskipTests -Dgpg.passphrase=<passphrase>
 
-1. Once artifacts have uploaded log into the Sonatype repository manager using the same credentials as JIRA. Release the deployment as described in this [guide](http://central.sonatype.org/pages/releasing-the-deployment.html).
+1. Once artifacts have uploaded log into the [Sonatype repository manager](https://oss.sonatype.org/) using the same credentials as JIRA. Release the deployment as described in this [guide](http://central.sonatype.org/pages/releasing-the-deployment.html).
 
