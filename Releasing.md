@@ -55,3 +55,14 @@ Quick guide for cutting a release.
 
         git tag 0.7
         git push origin 0.7
+
+## Release on GitHub
+
+1. Switch back to the main repository, tag and push:
+
+        cd ../jeo
+        git tag 0.7
+        git push origin 0.7
+
+1. Visit [releases](https://github.com/jeo/jeo/releases). Find the tag just pushed and edit it, and click the "Publish release" button.
+    
