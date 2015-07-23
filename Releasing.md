@@ -33,7 +33,7 @@ Quick guide for cutting a release.
 
 ## Api Docs
 
-1. Checkout the [api](jeo/api) repository. This guide assumes you are checking it out parallel to the main repository.
+1. Checkout the [api](../../../api) repository. This guide assumes you are checking it out parallel to the main repository.
 
 1. Switch back to the root of the main repository and build the api docs with maven:
 
